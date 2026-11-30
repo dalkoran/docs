@@ -12,6 +12,7 @@ on and can stitch together with limited time.
 These repos are private because they contain copyrighted materials, and/or personal information.
 
 * [HarnSheet](HarnSheet/ReadMe.md)
+* [Adventure](Adventure/ReadMe.md)
 * [Cluedo Companion App](CluedoCompanion/ReadMe.md)
 * [TimeLife](TimeLife/ReadMe.md)
 * [TomTomPlaylist](TomTomPlaylist/ReadMe.md)
