@@ -16,14 +16,13 @@ An honest list of what is done, what is rough and what is next, reviewed against
 * Themes, Mica and Acrylic backgrounds
 
 ## Needs finishing
-* **Re-live** is only a gallery. It needs its own dashboard (highlights, stats, map and journal).
+* **Re-live** has a dashboard with lifetime totals and countries visited. Highlights, a world map and the journal are still to come.
 * **Day-centric Live view** - today's plan, distance, weather, journal and expenses on one screen.
 * **Day strips** - photo thumbnails under each day in Itinerary and Journal.
 * **Booking tracker** - deadlines for travel legs, and committed versus paid in the budget.
-* **Outlook re-sync** - detect events that changed or were deleted.
 * **Strava** - store the athlete ID and encrypt tokens (they are currently plain JSON).
 * **Tests** for the Live providers, dashboard page filtering and packing merges.
-* **Sync and backup** - data is local only.
+* **Sync between devices** - shared through a OneDrive or Google Drive folder, encrypted with a passphrase (Settings > Sync between devices). Android uses the system folder picker. Not yet: conflict list, background sync. Backup is separate.
 
 ## Candidate next features
 1. **Photo map** and **best-of curation** - geotagged photos on the day map and starred favourites for banners.

@@ -22,4 +22,7 @@ Focuses on one adventure: the current one, or the very next one.
 ## Overview
 Statistics for the selected adventure, grouped by theme: duration, nights, participants, distance, ascent, riding days, average speed, moving time, travel modes, photos, video duration, budget, packing, deadlines and plan check. Sport-specific tiles (ride, run, hike and so on) come from imported Strava activities.
 
-Re-live will reuse the same framework in future.
+## Re-live dashboard
+Totals across every completed adventure: adventures completed, days away, nights in a stay, countries visited and distance.
+
+Countries come from the locations your stays, activities and rides use, so a layover airport on the way to Tuscany does not count. Each location has a **Country** (looked up automatically, or typed as a two-letter code) and **Counts as visited** (Automatic, Yes or No) to override the rule.
